@@ -1,0 +1,116 @@
+*{ margin: 0; padding: 0; box-sizing: border-box; }
+
+.card-pais {
+    position: relative;
+    width: 300px;
+    background-color:oldlace;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+    gap:10px;
+    
+    text-align: center;
+}
+
+.card-pais img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.oferta {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color:rgb(69, 111, 69);
+    color: white;
+    padding: 5px 10px;
+    font-weight: bold;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    z-index: 10;
+}
+
+.cont_card {
+    padding: 15px;
+}
+
+.cont_card h3 { margin-bottom: 10px; color: #333; }
+.cont_card p { color: #666; font-size: 0.9rem; margin-bottom: 15px; }
+
+.cont_card button {
+    width: 100%;
+    padding: 10px;
+    background-color:darkkhaki;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.cont_card button:hover {
+    background-color:rgb(139, 134, 75);
+}
+
+header nav ul {
+list-style: none;
+margin: 0;
+padding: 0;
+text-align: center;
+}
+
+header nav li {
+display: inline-block;
+}
+
+header nav li a {
+display: block; 
+color:oldlace;
+text-decoration: none;
+padding: 1rem;
+}
+
+header nav li a:hover{
+background-color:rgb(115, 135, 81);
+color:rgb(255, 255, 255);
+border: 1px solid rgb(115, 135, 81);
+}
+
+.titulo { font-size: 1.8rem; color: oldlace; /* Ciano */ }
+
+.menu {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.header-site {
+    grid-area: cabecalho;
+    background-color:rgb(115, 135, 81);
+    color: white;
+    padding: 15px 30px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    z-index: 10;
+}
+
+#hero {
+    grid-area: lateral;
+    background-color:rgb(144, 167, 105);
+    padding: 30px 20px;
+    border-right: 1px solid #e1e4e8;
+    align-self: start;
+    text-align: center;
+}
+
+h1,h2,h3,p{
+    color:oldlace
+}
+
+footer{
+    background-color:rgb(115, 135, 81) ;
+}
+
+#galeria{
+    display: inline-block
+}
