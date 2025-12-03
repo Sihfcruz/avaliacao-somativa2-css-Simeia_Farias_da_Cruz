@@ -8,7 +8,6 @@
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
     overflow: hidden;
     gap:10px;
-    
     text-align: center;
 }
 
@@ -76,7 +75,7 @@ color:rgb(255, 255, 255);
 border: 1px solid rgb(115, 135, 81);
 }
 
-.titulo { font-size: 1.8rem; color: oldlace; /* Ciano */ }
+.titulo { font-size: 1.8rem; color: oldlace; }
 
 .menu {
     display: flex;
@@ -112,5 +111,5 @@ footer{
 }
 
 #galeria{
-    display: inline-block
+    display: inline-block;
 }
